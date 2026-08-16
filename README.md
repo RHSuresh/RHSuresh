@@ -14,7 +14,7 @@ Senior CS student at UConn — Cybersecurity concentration, Cognitive Science mi
 - 🔐 CompTIA Security+ · AWS Cloud Practitioner certified
 - 🛠️ Currently building at **LeaderLev Consulting** — SaaS auth, payments, cloud infra
 - 🧠 Interested in the intersection of security, AI behavior, and adversarial systems
-- 🌐 Portfolio → [rohitsuresh.dev](https://rhsuresh.github.io) &nbsp;|&nbsp; 📬 rhsuresh2000@gmail.com
+- 🌐 Portfolio → [GitHub Page](https://rhsuresh.github.io) &nbsp;|&nbsp; 📬 rhsuresh2000@gmail.com
 
 ---
 
