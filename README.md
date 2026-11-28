@@ -1,7 +1,7 @@
 <h1 align="center">Rohit Suresh</h1>
 
 <p align="center">
-  <b>Security-minded software engineer</b> · I build systems, then measure how they break.
+  <b>Security-minded software engineer</b>
 </p>
 
 <p align="center">
