@@ -1,133 +1,108 @@
-<div align="center">
-  <text x="400" y="58" font-family="monospace" font-size="28" font-weight="400" letter-spacing="-0.5" fill="#6fe0d4" text-anchor="middle">Rohit Suresh</text>
-</svg>
+<h1 align="center">Rohit Suresh</h1>
 
-</div>
+<p align="center">
+  <b>Security-minded software engineer</b> · I build systems, then measure how they break.
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://rhsuresh.github.io">Portfolio</a> &nbsp;·&nbsp;
+</p>
 
-**`Security-focused Full-Stack Developer`**
-
-Senior CS student at UConn — Cybersecurity concentration, Cognitive Science minor. I build secure, scalable systems and think carefully about the humans who abuse them.
-
-- 🎓 B.S. Computer Science @ University of Connecticut, May 2026
-- 🔐 CompTIA Security+ · AWS Cloud Practitioner certified
-- 🛠️ Currently building at **LeaderLev Consulting** — SaaS auth, payments, cloud infra
-- 🧠 Interested in the intersection of security, AI behavior, and adversarial systems
-- 🌐 Portfolio → [GitHub Page](https://rhsuresh.github.io) &nbsp;|&nbsp; 📬 rhsuresh2000@gmail.com
+<p align="center">
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B%20CE-0b4c48?style=flat-square" alt="Security+"/>
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-0b4c48?style=flat-square" alt="AWS CCP"/>
+  <img src="https://img.shields.io/badge/UConn-B.S.%20CS%20(Cybersecurity)%20'26-0b4c48?style=flat-square" alt="UConn"/>
+</p>
 
 ---
 
-### Languages
+### About Me
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python" title="Python"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="TypeScript" title="TypeScript"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript" title="JavaScript"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="32" alt="C++" title="C++"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="32" alt="C" title="C"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="32" alt="Java" title="Java"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="32" alt="Bash" title="Bash"/>
-</div>
-
-<br/>
-
-### Frontend
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" alt="React" title="React"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="32" alt="HTML5" title="HTML5"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="32" alt="CSS3" title="CSS3"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="32" alt="Tailwind CSS" title="Tailwind CSS"/>
-</div>
-
-<br/>
-
-### Backend & Databases
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" height="32" alt="Flask" title="Flask"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="32" alt="Supabase" title="Supabase"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL" title="PostgreSQL"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="32" alt="MySQL" title="MySQL"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="32" alt="SQLite" title="SQLite"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="32" alt="MongoDB" title="MongoDB"/>
-</div>
-
-<br/>
-
-### DevOps & Cloud
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker" title="Docker"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="32" alt="GitHub Actions" title="GitHub Actions"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="32" alt="AWS" title="AWS"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" alt="Linux" title="Linux"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git" title="Git"/>
-</div>
-
-<br/>
-
-### Tools & Other
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="32" alt="Jupyter" title="Jupyter"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="32" alt="Pandas" title="Pandas"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="32" alt="NumPy" title="NumPy"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="32" alt="OpenCV" title="OpenCV"/>
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="32" alt="VS Code" title="VS Code"/>
-</div>
+- **Associate Programmer @ Infosys** — Java/Spring Boot backend with **96.2% service-layer test coverage**
+- **Shipped a production SaaS** ([confirmaddress.app](https://confirmaddress.app)) — RLS-secured Supabase backend chaining **3 production APIs** into one workflow
+- **Scanned 20,000 websites** for security-header misconfigurations — found **36.6% unsafe CSP** and **82% insecure CORS**
+- **Quantified alert fatigue** — modeled a **~30% drop in SOC detection accuracy** when false positives double
 
 ---
 
-### GitHub Stats
+### Proof of work
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RHSuresh&theme=transparent&title_color=6fe0d4&text_color=c5dbd9&bg_color=0b4c48&border_color=1a7a72" height="165" alt="Profile Stats"/>
-  &nbsp;&nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RHSuresh&theme=transparent&title_color=6fe0d4&text_color=c5dbd9&bg_color=0b4c48&border_color=1a7a72" height="165" alt="Top Languages by Repo"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=RHSuresh&background=0b4c48&ring=6fe0d4&fire=6fe0d4&currStreakLabel=6fe0d4&sideLabels=c5dbd9&dates=93b3b1&border=1a7a72&border_radius=6&stroke=1a7a72" height="165" alt="GitHub Streak"/>
-</div>
+| Objective | Evidence | Link |
+|---|---|---|
+| Find security weaknesses at scale | Async scanner across **20,000 sites**; findings mapped to NIST controls | [repo](https://github.com/RHSuresh/Projects/tree/main/4402Project) |
+| Design event-driven cloud systems | Serverless auction on **8 AWS services** with atomic, all-or-nothing bid settlement | Course project |
+| Ship secure software to real users | Row-Level Security, OAuth2, security-gap remediation in production | [live](https://confirmaddress.app) |
+| Write tested, maintainable backend code | **96.2%** service-layer coverage with valid, invalid, and destructive test cases | Infosys (internal) |
+| Measure the human side of security | 8-hour SOC shift simulation of cognitive load and alert fatigue | [repo](https://github.com/RHSuresh/HumanLimitedSOCSim) |
+| Move data reliably between systems | OAuth2 Python ETL, **50+ enterprise records**, **100% accuracy** | Client work (private) |
 
 ---
 
-<div align="center">
+### Featured projects
 
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="60" viewBox="0 0 800 60">
-  <defs>
-    <linearGradient id="fadebottom" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#0b4c48" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#0b4c48"/>
-    </linearGradient>
-  </defs>
-  <rect width="800" height="60" fill="url(#fadebottom)"/>
-</svg>
+#### [HTTP Security Headers Adoption Monitor](https://github.com/RHSuresh/Projects/tree/main/4402Project)
+`Python` `asyncio` `aiohttp` `Data Analysis`
+- **Problem:** How many of the most popular websites have misconfigured headers?
+- **Built:** An async scanner that crawls and grades CSP, CORS, and related headers across 20,000 sites.
+- **Result:** 36.6% of CSP policies unsafe, 82% of CORS setups insecure; every finding mapped to a NIST control.
 
-</div>
+#### Serverless Online Auction Platform
+`AWS Lambda` `API Gateway` `DynamoDB` `Step Functions` `SNS` `SQS` `EventBridge` `S3` `React` `GitHub Actions`
+- **Problem:** Bids must be validated in real time and auctions must close without race conditions.
+- **Built:** An Express Step Functions state machine (JSONata) enforcing fund sufficiency and highest-bid rules, plus SNS → SQS → EventBridge notifications to bidders.
+- **Result:** Atomic auction-close transactions, fully automated CI/CD deploys, React frontend on S3 with CORS-scoped API routes.
+
+#### confirmaddress.app — LeaderLev Consulting
+`Supabase` `PostgreSQL` `OAuth2` `Slack API` `Handwrytten API`
+- **Problem:** A manual address-confirmation and mailing process for a consulting client.
+- **Built:** A full-stack platform with RLS policies, a Slack bot, and Handwrytten integration, plus an ETL pipeline syncing Google Sheets, Zapier, and Lightfield CRM.
+- **Result:** Three production APIs chained into one automated workflow.
+#### [Human-Limited SOC Simulation](https://github.com/RHSuresh/HumanLimitedSOCSim)
+`Python` `Cognitive Modeling` `matplotlib`
+- **Problem:** Security tooling assumes analysts don't get tired. They do.
+- **Built:** A simulation grounded in Wickens' Multiple Resource Theory, modeling analyst miss rate and triage delay across an 8-hour shift under controlled false-positive volumes.
+- **Result:** Doubling false positives cut detection accuracy by ~30% showing us that tuning alerts is necessary.
+
+<details>
+<summary><b>More projects</b></summary>
+
+- **[Illegal Parking Detection](https://github.com/RHSuresh/Projects/tree/main/Illegal%20Parking%20Detection)** — computer-vision detector built at the Voxel51 Hackathon (led 3-person team). `Python` `CV` `Docker` `MongoDB`
+- **[Pet Adoption Website](https://github.com/RHSuresh/Projects/tree/main/cse2102-spring25-team3-main)** — full-stack app built by a 4-person Agile team with CI/CD. `React` `Flask` `SQL`
+- **[Hate Speech Classification Model](https://github.com/RHSuresh/Projects/tree/main/Hate%20Speech%20Classification%20Model)** — machine-learning model that classifies text as hateful or not. `Python` `ML`
+- **Club-Matching API** — Python API matching students to clubs for UConn Data Science Club.
+
+</details>
+
+---
+
+### Experience
+
+| Role | Company | When | Outcome |
+|---|---|---|---|
+| Associate Programmer | Infosys | Jul 2026 – Present | Implemented Spring Boot REST backend, 96.2% test coverage |
+| Full-Stack Developer | LeaderLev Consulting | Jun 2025 – Jun 2026 | Shipped confirmaddress.app to production |
+| Full-Stack Developer | Trust2Connect.ai | Dec 2025 - Dec 2025 | ETL with 100% data accuracy; solved Windows MAX_PATH limits |
+
+---
+
+### Skills — and where I've used them
+
+| Area | Tools | Proven in |
+|---|---|---|
+| Security | NIST CSF, security headers, RLS, OAuth2/JWT, Wireshark | Headers Monitor, confirmaddress.app, Cybersecurity Lab |
+| Cloud | AWS Lambda, API Gateway, DynamoDB, Step Functions, SNS/SQS, S3, EventBridge | Auction Platform |
+| Backend | Java Spring Boot, Python, Flask, PostgreSQL, Supabase, REST | Infosys, LeaderLev, Pet Adoption |
+| Frontend | React, TypeScript, Tailwind | Auction Platform, Pet Adoption |
+| DevOps | Docker, GitHub Actions, Linux | Auction CI/CD, Parking Detection |
+| Testing | JUnit, Mockito | Infosys |
+
+---
+
+<details>
+<summary><b>GitHub activity</b></summary>
+<br/>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RHSuresh&theme=transparent&title_color=6fe0d4&text_color=c5dbd9&bg_color=0b4c48&border_color=1a7a72" height="150" alt="Profile Stats"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=RHSuresh&background=0b4c48&ring=6fe0d4&fire=6fe0d4&currStreakLabel=6fe0d4&sideLabels=c5dbd9&dates=93b3b1&border=1a7a72&border_radius=6&stroke=1a7a72" height="150" alt="GitHub Streak"/>
+</p>
+</details>
