@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rhsuresh.github.io">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://rhsuresh.github.io">Portfolio</a> &nbsp;&nbsp;
 </p>
 
 <p align="center">
