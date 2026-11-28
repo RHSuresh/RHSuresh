@@ -85,7 +85,7 @@
 
 ---
 
-### Skills — and where I've used them
+### Where I have applied my skills
 
 | Area | Tools | Proven in |
 |---|---|---|
